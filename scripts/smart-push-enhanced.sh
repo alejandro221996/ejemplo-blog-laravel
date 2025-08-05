@@ -91,8 +91,8 @@ create_repo() {
         gh_args="$gh_args --description \"$DESCRIPTION\""
     fi
     
-    # Agregar topics relevantes para Laravel
-    gh_args="$gh_args --add-topic laravel,php,blog,web-development"
+    # Agregar topics relevantes para Laravel (se pueden agregar después)
+    # gh_args="$gh_args --add-topic laravel,php,blog,web-development"
     
     # Crear repositorio
     if eval "gh repo create \"$REPO_NAME\" $gh_args --push --source=."; then
